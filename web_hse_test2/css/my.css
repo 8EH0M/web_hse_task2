@@ -1,0 +1,241 @@
+/* ШРИФТ ДЛЯ ВСЕГО САЙТА */
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(228, 197, 255);
+    background-color: rgb(35, 31, 39);
+    font-family: 'ValvePulp'
+}
+
+
+/* Отступ у подзаголовков карточек */
+.card-subtitle {
+    margin-top: 1.5rem;
+    color: rgb(228, 197, 255);
+}
+
+/* Настройки изображений людей */
+.people {
+    align-self: center;
+    height: 300px;
+    width: fit-content;
+}
+
+/* Прижимаем блок с оценкой к низу карточки */
+.card-bottom {
+    margin-top: auto;
+}
+
+.site-header {
+    width: 100%;
+    min-height: 200px;
+    background-image: url("../images/background_texture.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: #b689fe;
+    text-align: center;
+    font-family: 'ValveOracle';
+    font-weight: 600px;
+    font-size: 72px;
+
+      animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+
+    from {
+        text-shadow: 0 0 5px #9224ad,
+                     0 0 10px #9224ad;
+    }
+
+    to {
+        text-shadow: 0 0 15px #8400ff,
+                     0 0 25px #8400ff,
+                     0 0 40px #8400ff;
+    }
+
+}
+
+.site-header .container {
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Первый шрифт */
+@font-face {
+    font-family: 'ValveOracle';
+    src: url('../fonts/valveoracle-semibold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* Второй шрифт */
+@font-face {
+    font-family: 'ValvePulp';
+    src: url('../fonts/valvepulp-bold.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+.card-body {
+  background-color: rgb(35, 31, 39);
+  color:rgb(228, 197, 255);
+}
+
+.nav-link {
+  color: rgb(164, 70, 247);
+}
+
+.card-link {
+  color: rgb(164, 70, 247);
+}
+
+.recommend-btn {
+    width: 100px;
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.card {
+    --bs-card-border-color: #8b5ca8;
+}
+
+.nav-tabs {
+    --bs-nav-tabs-border-color: #8b5ca8;
+}
+
+.btn-outline-danger{
+  color: #941749;
+}
+
+.btn-outline-succes{
+  color: #cfb947;
+}
+
+.photo-list {
+    background-color: rgb(35, 31, 39);
+}
+
+.photo-item {
+    background-color: rgb(35, 31, 39);
+    color: rgb(228, 197, 255);
+    border-color: #8b5ca8 !important;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: rgb(35, 31, 39);
+    color: rgb(228, 197, 255);
+    border-color: #8b5ca8;
+}
+
+.card-footer {
+    background-color: rgb(35, 31, 39);
+    color: rgb(228, 197, 255);
+    border-color: #8b5ca8;
+}
+
+.page-container {
+    width: 95%;
+    max-width: 1600px;
+}
+
+/* Увеличиваем заголовки разделов */
+.card-title {
+    font-size: 2.1rem;
+}
+
+/* Увеличиваем основной текст */
+.card-text {
+    font-size: 1.3rem;
+}
+
+.card-link {
+    font-size: 1.5rem;
+}
+
+h6 {
+    font-size: 1.7rem;
+}
+
+.photo-item {
+    flex: 0 1 250px;
+}
+
+.photo-image {
+    width: 100%;
+    max-width: 220px;
+}
+
+.product-price {
+    color: #cede7d;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+
+/* Общий контейнер с карточками участников */
+.people-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 24px;
+
+    background-color: rgb(35, 31, 39);
+    padding: 24px;
+}
+
+/* Карточки участников */
+.person-card {
+    flex: 0 1 320px;
+    max-width: 360px;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: rgb(35, 31, 39);
+    color: rgb(228, 197, 255);
+
+    border: 1px solid #8b5ca8;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Фотографии участников */
+.person-card .people {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Внутренняя часть карточки */
+.person-card-body {
+    padding: 16px;
+}
+
+/* Текст карточек */
+.person-card-body .card-subtitle,
+.person-card-body .card-title,
+.person-card-body .card-text {
+    color: rgb(228, 197, 255);
+}
+
+/* Ссылки */
+.person-card-body a {
+    color: #a446f7;
+}
+
+/* Адаптация для смартфонов */
+@media (max-width: 576px) {
+    .person-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
