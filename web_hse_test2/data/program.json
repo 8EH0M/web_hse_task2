@@ -13,8 +13,8 @@
       "photo": "./images/kushayu.jpg",
       "alt": "Фото студента",
       "note": "Студент 2 курса",
-      "kr1Url": "https://github.com/8EH0M/web_hse_task1",
-      "kr2Url": "https://github.com/8EH0M/web_hse_task2"
+      "test1": "https://github.com/8EH0M/web_hse_task1",
+      "test2": "https://github.com/8EH0M/web_hse_task2"
     },
     {
       "role": "Академический руководитель",

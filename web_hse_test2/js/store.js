@@ -20,27 +20,27 @@ fetch("./data/store.json")
         }
 
         // Создаём карточки фотографий
-        list.innerHTML = data.map(product => `
+        list.innerHTML = data.map(game => `
             <li style="width: 210px"
                 class="d-flex flex-column m-1 p-1 border photo-item">
 
                 <img
                     style="width: 180px"
                     class="align-self-center mb-2"
-                    src="${product.img}"
-                    alt="${product.title}"
+                    src="${game.img}"
+                    alt="${game.title}"
                 >
 
                 <div class="card-bottom">
-                    <h6 class="card-subtitle">${product.title}</h6>
+                    <h6 class="card-subtitle">${game.title}</h6>
 
                     <p class="card-text product-price">
-                        ${product.description}
+                        ${game.description}
                     </p>
 
                     <input type="hidden"
-                        name="vendor_code"
-                        value="${product.vendor_code}">
+                        name="code"
+                        value="${game.code}">
 
                     <p class="card-text mb-0">
                         Количество

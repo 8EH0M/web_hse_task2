@@ -2,35 +2,35 @@
   {
     "id": "1",
     "title": "Эпичные Схватки Боевых Магов",
-    "vendor_code": "111",
+    "code": "11",
     "description": "2499₽",
     "img": "/images/wizards_1.jpg"
   },
   {
     "id": "2",
     "title": "Цитадели",
-    "vendor_code": "222",
+    "code": "22",
     "description": "1490₽",
     "img": "./images/citadels_2.jpg"
   },
   {
     "id": "3",
     "title": "Азул",
-    "vendor_code": "333",
+    "code": "33",
     "description": "4990₽",
     "img": "./images/Azul_3.jpg"
   },
   {
     "id": "4",
     "title": "Цербер",
-    "vendor_code": "444",
+    "code": "44",
     "description": "2790₽",
     "img": "./images/Cerberus_4.jpg"
   },
   {
     "id": "5",
     "title": "Мачи Коро",
-    "vendor_code": "555",
+    "code": "55",
     "description": "1490₽",
     "img": "./images/Machi_Koro_5.jpg"
   }
